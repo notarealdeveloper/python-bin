@@ -11,5 +11,5 @@ bin.cat('/etc/hosts').grep('[0-9]*')
 
 bin.curl('-s icanhazip.com')
 
-bin.cowsay('hello')
+bin.cowsay('hello')  # requires cowsay
 ```
